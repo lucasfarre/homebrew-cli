@@ -1,15 +1,15 @@
 class Mockloc < Formula
   desc "Mock GPS locations on Android devices via ADB"
   homepage "https://github.com/freenowtech/mockloc"
-  url "https://github.com/freenowtech/mockloc/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+  url "https://github.com/freenowtech/mockloc/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "b8a46e2df615798efad9c715477baed1979a933ec48e2d0ccc955bab448da733"
   license "Apache-2.0"
 
   depends_on "python@3"
 
   resource "apk" do
-    url "https://github.com/freenowtech/mockloc/releases/download/v0.1.0/mockloc.apk"
-    sha256 "ebf3e7fd7c6941b1a77330b92b7dfa96a3a8774d8d1ee472ba7f5d7216ada878"
+    url "https://github.com/freenowtech/mockloc/releases/download/v0.2.0/mockloc.apk"
+    sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
   end
 
   def install
