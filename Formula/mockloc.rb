@@ -9,7 +9,7 @@ class Mockloc < Formula
 
   resource "apk" do
     url "https://github.com/freenowtech/mockloc/releases/download/v0.2.0/mockloc.apk"
-    sha256 "0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5"
+    sha256 "0bedba07cd92f9d753011d2c805af78621a10bcdc35bf68f8c7660445c37602b"
   end
 
   def install
